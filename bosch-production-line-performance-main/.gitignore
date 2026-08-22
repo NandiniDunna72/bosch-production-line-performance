@@ -1,0 +1,14 @@
+# Virtual environment
+venv/
+
+# Local data files (large datasets)
+data/
+
+# Python cache and checkpoints
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# User configurations
+.kaggle/
